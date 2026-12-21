@@ -1,0 +1,9 @@
+build/
+.cache/
+*.o
+*.obj
+*.elf
+*.map
+*.bin
+*.hex
+*.su
