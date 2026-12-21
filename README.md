@@ -1,2 +1,2 @@
-# grip_strenght_analyser
+# grip_strength_analyser
 STM32 project on a NUCLEO
