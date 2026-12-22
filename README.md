@@ -9,8 +9,8 @@ What you need to play around with it:
                    just play around with the idle and raw max values)
 - 1x strong magnets to trigger the Hall-Element
 - 1x rubber ring to train gripstrength, then mount the Hall sensor and the 
-  Magnets into this ring and zou have your mechanical grip strength analyser.
-- STM 32 microcontroller
+  Magnets into this ring and you have your mechanical grip strength analyser.
+- STM 32 microcontroller (Nucleo)
 
 connect the sensor with the desired supply voltage, GND and the analog in if the adc and have fun :)
 
